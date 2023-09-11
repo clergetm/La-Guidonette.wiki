@@ -25,7 +25,7 @@ npm install -g angular/cli@14.2.1
 It is necessary to have a minimum version of **jdk 18.X.X**
 You can check using `java --version`
 
-# Routes
+# API
 | Call          | Type     | URL                         | Body                             | Return      |
 |---------------|----------|-----------------------------|----------------------------------|-------------|
 | `getProducts` | **GET**  | `/products?page=_&size=_`   |                                  | `[Product]` |

@@ -33,4 +33,4 @@ You can check using `java --version`
 | `search`      | **GET**  | `/search?label_&category=_` |                                  | `[Product]` |
 | `getUser`     | **GET**  | `/user/id`                  | *Header*: Token                    | `User`      |
 | `payOrder`    | **POST** | `/payment`                  | *Header*: Order + Card and *Body*: Token | `Boolean`   |
-| `createOrder  | **POST** | `/torders`                  | *Header*: Token                  | `[Order]     |
+| `createOrder` | **POST** | `/torders`                  | *Header*: Token                  | `[Order]     |

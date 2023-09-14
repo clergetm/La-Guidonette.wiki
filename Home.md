@@ -34,3 +34,10 @@ You can check using `java --version`
 | `getUser`     | **GET**  | `/user/id`                  | *Header*: Token                    | `User`      |
 | `payOrder`    | **POST** | `/payment`                  | *Header*: Order + Card and *Body*: Token | `Boolean`   |
 | `createOrder` | **POST** | `/torders`                  | *Header*: Token                  | `Order`    |
+
+# Liquibase
+
+Everytime you change branch, you may need to _reset_ liquibase with
+```
+./mvnw liquibase:clearCheckSums liquibase:dropAll
+```
